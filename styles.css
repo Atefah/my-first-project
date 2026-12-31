@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; padding: 1rem; font-family: Arial, sans-serif; line-height: 1.6; color: #251936; background: #faf8fd; }
+.container { max-width: 60rem; margin-inline: auto; }
+.card { padding: 1rem; margin-block: 1rem; border: 2px solid #6f20a6; border-radius: 12px; background: #efeaf6; }
+button { padding: .6rem 1rem; font: inherit; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #2458a6; outline-offset: 3px; }
+
